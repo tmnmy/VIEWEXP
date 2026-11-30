@@ -1,5 +1,16 @@
 # Historique des versions
 
+## 0.41.3
+
+- **Démarrage automatique.** Activez ou désactivez **Lancer VIEWEXP avec Windows** dans les **Options**, puis cliquez sur **Enregistrer**.
+- **Ouverture de session.** Si la zone de notification Windows est encore en cours de démarrage, VIEWEXP attend qu’elle soit disponible pour afficher son icône.
+
+## 0.41.2
+
+- L’aperçu audio affiche deux courbes irisées, une par canal. Les aperçus audio et vidéo mémorisent le volume.
+- Le comparateur vidéo propose une lecture commune et des commandes indépendantes pour les pistes A et B.
+- Le comparateur d’images accepte des pas de 45° pour le wipe et trois gains en mode Différence.
+
 ## 0.34.7
 
 Depuis la 0.30.10, les comparateurs d’images et de textes peuvent rester ouverts dans plusieurs fenêtres. Les deux sont accessibles depuis l’icône VIEWEXP près de l’horloge.
